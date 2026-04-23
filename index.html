@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glassmorphism Login UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Background Animation -->
+  <div class="background">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Login Box -->
+  <div class="login-container">
+    <div class="glass-box">
+      <p class="eyebrow">Welcome Back</p>
+      <h2>Sign in to your account</h2>
+      <p class="subtitle">Access your dashboard, projects, and team updates in one place.</p>
+
+      <div class="input-box">
+        <input type="text" required />
+        <label>Username or Email</label>
+      </div>
+
+      <div class="input-box">
+        <input type="password" required />
+        <label>Password</label>
+      </div>
+
+      <div class="row-actions">
+        <label class="check-wrap">
+          <input type="checkbox" />
+          <span>Remember me</span>
+        </label>
+        <a href="#" aria-label="Reset password">Forgot password?</a>
+      </div>
+
+      <button type="button">Sign In</button>
+
+      <p class="note">New here? <a href="#">Create an account</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
